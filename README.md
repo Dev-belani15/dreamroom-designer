@@ -1,5 +1,7 @@
 # DreamRoom Designer
 
+[![License: MIT](https://img.shields.io/badge/License-MIT-2ea44f.svg)](LICENSE)
+
 [![Build and checks](https://github.com/Dev-belani15/dreamroom-designer/actions/workflows/ci.yml/badge.svg)](https://github.com/Dev-belani15/dreamroom-designer/actions/workflows/ci.yml)
 
 **Design a room, move furniture, experiment with color and export the result — directly in your browser.**
@@ -56,3 +58,7 @@ Created by [Dev Belani](https://github.com/Dev-belani15).
 ## Project guidelines
 
 [Contributing](CONTRIBUTING.md) · [Security policy](SECURITY.md)
+
+## License and attribution
+
+Original source code and documentation: [MIT License](LICENSE). Third-party assets and media retain their respective terms; see [NOTICE.md](NOTICE.md).
