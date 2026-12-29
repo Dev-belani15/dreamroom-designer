@@ -1,5 +1,7 @@
 # DreamRoom Designer
 
+[![Build and checks](https://github.com/Dev-belani15/dreamroom-designer/actions/workflows/ci.yml/badge.svg)](https://github.com/Dev-belani15/dreamroom-designer/actions/workflows/ci.yml)
+
 **Design a room, move furniture, experiment with color and export the result — directly in your browser.**
 
 ![Next.js](https://img.shields.io/badge/Next.js-000000?logo=nextdotjs&logoColor=white) ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=white) ![React](https://img.shields.io/badge/React-61DAFB?logo=react&logoColor=black) ![Zustand](https://img.shields.io/badge/Zustand-State-6366F1) ![Framer Motion](https://img.shields.io/badge/Framer_Motion-0055FF) ![Local First](https://img.shields.io/badge/Local--First-2ea44f)
@@ -50,3 +52,7 @@ npm run start
 Design saves are browser-local. Clearing browser storage may remove saved rooms; export designs you wish to keep. No API keys are required for the editor.
 
 Created by [Dev Belani](https://github.com/Dev-belani15).
+
+## Project guidelines
+
+[Contributing](CONTRIBUTING.md) · [Security policy](SECURITY.md)
